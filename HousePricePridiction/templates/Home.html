@@ -1,0 +1,44 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            background-image: url("{%static 'house1.jpg'%}");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 100vh;
+            background-attachment: fixed;
+            text-align: center;
+            }
+
+        h2{
+            margin-top: 150px;
+            font-size: 40px;
+        }
+        h1{
+            font-size: 60px;
+        }
+        input[type=submit]{
+            background-color: black;
+            color: white;
+            cursor: pointer;
+            padding: 16px 32px;
+        }
+    </style>
+
+</head>
+<body >
+    <h2>Welcome To</h2>
+    <h1>House Price Prediction System</h1>
+    <form action ="pridict">
+        <input type ="submit" value="START">
+    </form>
+</body>
+</html>

@@ -1,0 +1,98 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Predict</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery (fix the double slash) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<!-- Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+</head>
+<style>
+    body {
+         background-image: url("{%static 'images.jpg'%}");
+         background-size: cover;
+         background-repeat: no-repeat;
+         /*background-position: center;*/
+         min-height: 100vh;
+         text-align: center;
+    }
+    .main{
+        /*position: fixed;
+        top: 120px;
+        left: 410px;
+        width: 700px;*/
+        margin-top: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        max-width:600px;
+        width:90%;
+        background-color: gainsboro;
+        align-content: center;
+        border-radius: 5%;
+    }
+    div{
+        padding:15px;
+    }
+    input[type=submit]{
+        background-color: black;
+        color: white;
+        cursor: pointer;
+        padding: 14px 32px;
+    }
+    h1{
+        font-size: 41px;
+    }
+    h2{
+        font-size: 30px;
+        color: DarkRed;
+    }
+</style>
+<body>
+    <div class="main">
+        <h1>Please Enter The Following values:</h1>
+        <form action="result">
+            <div class="row">
+                <div class="col-sm-6" style="background-color: bisque">
+                    <p>Avg.Area Income</p>
+                    <input type="text" name="n1">
+                </div>
+            <div class="col-sm-6" style="background-color: DarkSeaGreen">
+                    <p>Avg.Area House</p>
+                    <input type="text" name="n2">
+                </div>
+                <div class="col-sm-6" style="background-color: LightPink">
+                    <p>Avg.Area Number of Rooms</p>
+                    <input type="text" name="n3">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-sm-6" style="background-color: Turquoise">
+                    <p>Avg.Area Number Of BedRooms</p>
+                    <input type="text" name="n4">
+                </div>
+
+                 <div class="col-sm-6" style="background-color:RosyBrown">
+                    <p>Avg.Area Population</p>
+                    <input type="text" name="n5">
+                </div>
+            </div>
+            <div class="row">
+                <input type="submit" value="PREDICT">
+            </div>
+        </form>
+        <div class="row">
+            <h2>{{result2}}</h2>
+        </div>
+    </div>
+</body>
+</html>
